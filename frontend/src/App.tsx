@@ -1,35 +1,23 @@
-import { useEffect, useState } from 'react'
+import { Routes, Route, Link } from "react-router";
+import Catalog from "./pages/Catalog";
+import Cart from "./pages/Cart";
+import Status from "./pages/Status";
+import Profile from "./pages/Profile";
 
-function App() {
-  const [status, setStatus] = useState('Connecting...')
-  const [message, setMessage] = useState('')
-
-  useEffect(() => {
-    fetch('/api/health')
-        .then(response => {
-          if (!response.ok) {
-            throw new Error('API request failed')
-          }
-          return response.json()
-        })
-        .then(data => {
-          setStatus(data.status)
-          setMessage(data.message)
-        })
-        .catch(() => {
-          setStatus('DOWN')
-          setMessage('Unable to connect to backend')
-        })
-  }, [])
-
-  return (
-      <div>
-        <h1>PlantStore</h1>
-        <h2>E-commerce Platform</h2>
-        <p>Backend Status: {status}</p>
-        <p>{message}</p>
-      </div>
-  )
+export default function App() {
+    return (
+        <>
+            <Routes>
+                <Route path="/" element={<Catalog />} />
+                <Route path="/cart" element={<Cart />} />
+                <Route path="/status" element={<Status />} />
+                <Route path="/profile" element={<Profile />} />
+            </Routes>
+            <nav>
+                <Link to="/">🌿 Browse</Link>
+                <Link to="/cart">🪴 Cart</Link>
+                <Link to="/profile">👤 Profile</Link>
+            </nav>
+        </>
+    );
 }
-
-export default App
