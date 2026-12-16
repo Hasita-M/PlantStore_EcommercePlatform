@@ -1,4 +1,4 @@
-package com.plantstore.entity;
+package com.plantstore.model;
 
 import jakarta.persistence.*;
 

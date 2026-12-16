@@ -13,9 +13,16 @@ public class SecurityConfig {
             HttpSecurity http) throws Exception {
 
         http.authorizeHttpRequests(auth -> auth
+                .dispatcherTypeMatchers(jakarta.servlet.DispatcherType.FORWARD,
+                        jakarta.servlet.DispatcherType.ERROR).permitAll()//matches get requests and jsp
                 .requestMatchers(
+                        "/",
+                        "/products",
+                        "/css/**",
+                        "/images/**",
                         "/api/health",
                         "/actuator/health"
+
                 ).permitAll()
                 .anyRequest().authenticated()
         );
