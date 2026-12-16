@@ -17,6 +17,10 @@ public class SecurityConfig {
                         "/api/health",
                         "/actuator/health"
                 ).permitAll()
+
+                .requestMatchers("/api/admin/**")
+                .hasRole("ADMIN")
+
                 .anyRequest().authenticated()
         );
 
