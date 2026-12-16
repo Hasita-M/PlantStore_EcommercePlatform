@@ -1,6 +1,6 @@
 package com.plantstore.repository;
 
-import com.plantstore.entity.Product;
+import com.plantstore.model.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

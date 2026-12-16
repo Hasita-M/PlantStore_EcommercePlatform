@@ -1,8 +1,8 @@
 package com.plantstore.service.admin;
 
 import com.plantstore.dto.admin.*;
-import com.plantstore.entity.Category;
-import com.plantstore.entity.Product;
+import com.plantstore.model.Category;
+import com.plantstore.model.Product;
 import com.plantstore.repository.CategoryRepository;
 import com.plantstore.repository.ProductRepository;
 

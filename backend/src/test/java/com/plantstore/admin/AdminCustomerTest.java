@@ -1,7 +1,7 @@
 package com.plantstore.admin;
 
-import com.plantstore.entity.Customer;
-import com.plantstore.entity.Role;
+import com.plantstore.model.Customer;
+import com.plantstore.model.Role;
 import com.plantstore.repository.CustomerRepository;
 
 import org.junit.jupiter.api.BeforeEach;

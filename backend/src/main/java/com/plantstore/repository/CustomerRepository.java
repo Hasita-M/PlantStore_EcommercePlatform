@@ -1,7 +1,7 @@
 package com.plantstore.repository;
 
-import com.plantstore.entity.Customer;
-import com.plantstore.entity.Role;
+import com.plantstore.model.Customer;
+import com.plantstore.model.Role;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
