@@ -14,10 +14,12 @@ public class ProductDaoImpl implements ProductDao {
     @PersistenceContext
     private EntityManager entityManager;
 
+    @Override
     public List<Product> findAll() {
         return entityManager.createQuery("SELECT p FROM Product p", Product.class)
                 .getResultList();
     }
+    @Override
     public List<Product> findFiltered(Long categoryId, String brand, String sort) {
         String sortOrder = "p.name ASC";
         if ("nameDesc".equals(sort)) sortOrder = "p.name DESC";
@@ -33,16 +35,19 @@ public class ProductDaoImpl implements ProductDao {
                 .setParameter("brand", brand).getResultList();
     }
 
+    @Override
     public List<String> findBrands() {
         return entityManager.createQuery("SELECT DISTINCT p.brand FROM Product p ORDER BY p.brand", String.class)
                 .getResultList();
     }
 
+    @Override
     public List<Category> findCategories() {
         return entityManager.createQuery("SELECT c FROM Category c ORDER BY c.name", Category.class)
                 .getResultList();
     }
 
+    @Override
     public List<Product> search(List<Product> products,  String keyword) {
         String word = keyword.toLowerCase();
         List<Product> results = new ArrayList<>();
@@ -61,6 +66,7 @@ public class ProductDaoImpl implements ProductDao {
         return results;
     }
 
+    @Override
     public Product findById(Long id) {
         return entityManager.find(Product.class, id);
     }

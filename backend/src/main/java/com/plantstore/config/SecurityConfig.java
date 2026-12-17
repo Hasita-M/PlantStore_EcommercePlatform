@@ -22,7 +22,9 @@ public class SecurityConfig {
                         "/images/**",
                         "/api/health",
                         "/actuator/health",
-                        "/products/**"
+                        "/products/**",
+                        "/cart/**",
+                        "/login", "/register", "/checkout"
                 ).permitAll()
 
                 .requestMatchers("/api/admin/**")

@@ -25,6 +25,7 @@ h1 {
 body {
     background-color: #DCF0D0;
     color: #23432A;
+    padding-bottom: 80px;
 
 }
 
@@ -94,4 +95,115 @@ body {
     background-color: #2E7D32;
     color: white;
     padding: 8px 16px;
+}
+
+.rows {
+    display: grid;
+    grid-template-columns: 200px 450px;
+    gap: 15px;
+    width: 545px;
+    margin: 8px auto;
+    padding: 8px;
+    background-color: #FBF5E1;
+    border: 1px solid gray;
+}
+
+.final-bottom form {
+    display: inline;
+}
+
+.final-bottom {
+    text-align: center;
+}
+
+.checkout {
+    background-color: #E6B022;
+    color: #23432A;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+
+.menuBar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    background-color: #1E3B22;
+    color: #E6B022;
+}
+.menuBar a {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    color: inherit;
+    text-decoration: none;
+    border-right: 1px solid #E6B022;
+}
+
+.login {
+    display: grid;
+    grid-template-columns: 400px 400px;
+    justify-content: center;
+    margin-top: 100px;
+    zoom: 1.3;
+    padding-left: 100px;
+}
+
+.login input {
+    margin-bottom: 15px;
+}
+
+.login form {
+    display: inline-block;
+}
+
+.login button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 30px;
+}
+
+.statusMessage {
+    text-align: center;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.buttons form {
+    display: inline;
+}
+
+.buttons button {
+    display: inline;
+}
+
+.checkout-title {
+    text-align: center;
+}
+
+.checkout-box {
+    width: 400px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #FBF5E1;
+    border: 1px solid gray;
+    font-size: 20px;
+}
+
+.checkout-box input, .checkout-box select {
+    margin: 8px 0 8px 10px;
+}
+
+.checkout {
+    background-color: #E6B022;
+    color: #23432A;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
 }

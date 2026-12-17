@@ -1,7 +1,8 @@
 <%@ taglib prefix="c" uri="jakarta.tags.core" %>
 <html>
 <head>
-  <link rel="stylesheet" href="/css/style.css">
+    <title>Plants Store</title>
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
   <h1>Plants Store</h1>
@@ -54,6 +55,11 @@
            <p>$${product.price}</p>
         </a>
      </c:forEach>
+  </div>
+  <div class="menuBar">
+      <a href="/products">Browse</a>
+      <a href="/cart">Cart</a>
+      <a href="/profile">Profile</a>
   </div>
 </body>
 </html>
