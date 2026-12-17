@@ -10,4 +10,6 @@ public interface ProductDao {
     List<Product> findFiltered(Long categoryId, String brand, String sort);
     List<String> findBrands();
     List<Category> findCategories();
+    List<Product> search(List<Product> products, String keyword);
+    Product findById(Long id);
 }

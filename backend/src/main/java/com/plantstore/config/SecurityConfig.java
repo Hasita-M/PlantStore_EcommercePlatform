@@ -21,8 +21,8 @@ public class SecurityConfig {
                         "/css/**",
                         "/images/**",
                         "/api/health",
-                        "/actuator/health"
-
+                        "/actuator/health",
+                        "/products/**"
                 ).permitAll()
 
                 .requestMatchers("/api/admin/**")

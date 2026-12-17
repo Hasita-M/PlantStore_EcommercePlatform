@@ -6,7 +6,15 @@
 <body>
   <h1>Plants Store</h1>
 
-  <form class="filters" action="/products" method="get">
+  <div class="search">
+      <input type="text" name="searchWords" form="filters" placeholder="Search plants"
+             value="<c:out value='${param.searchWords}'/>">
+      <button type="submit" form="filters">Search</button>
+      <a href="/products">Clear all</a>
+  </div>
+
+
+  <form id="filters" class="filters" action="/products" method="get">
       <h3>Filter plants</h3>
 
       <label for="categoryId">Category</label>
@@ -39,12 +47,12 @@
 
   <div class="container">
     <c:forEach var="product" items="${products}">
-        <div class="card">
-          <img src="${product.imageUrl}">
-          <h3>${product.name}</h3>
-          <h4>${product.brand}</h4>
-          <p>$${product.price}</p>
-        </div>
+        <a class="card" href="/products/${product.id}">
+           <img src="${product.imageUrl}">
+           <h3>${product.name}</h3>
+           <h4>${product.brand}</h4>
+           <p>$${product.price}</p>
+        </a>
      </c:forEach>
   </div>
 </body>

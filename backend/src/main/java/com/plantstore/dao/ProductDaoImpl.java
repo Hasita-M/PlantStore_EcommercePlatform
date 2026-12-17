@@ -6,6 +6,7 @@ import jakarta.persistence.EntityManager;
 import jakarta.persistence.PersistenceContext;
 import org.springframework.stereotype.Repository;
 
+import java.util.ArrayList;
 import java.util.List;
 
 @Repository
@@ -40,5 +41,27 @@ public class ProductDaoImpl implements ProductDao {
     public List<Category> findCategories() {
         return entityManager.createQuery("SELECT c FROM Category c ORDER BY c.name", Category.class)
                 .getResultList();
+    }
+
+    public List<Product> search(List<Product> products,  String keyword) {
+        String word = keyword.toLowerCase();
+        List<Product> results = new ArrayList<>();
+
+        for (Product p : products) {
+            String name = p.getName().toLowerCase();
+            String description = p.getDescription();
+            if (description == null){
+                description = "";
+            }
+
+            if (name.contains(word) || description.toLowerCase().contains(word)) {
+                results.add(p);
+            }
+        }
+        return results;
+    }
+
+    public Product findById(Long id) {
+        return entityManager.find(Product.class, id);
     }
 }

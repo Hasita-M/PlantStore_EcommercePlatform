@@ -2,8 +2,11 @@
     background-color: #FBF5E1;
     border: 1px solid gray;
     display: inline-block;
-    text-align: center
+    text-align: center;
+    color: inherit;
+    text-decoration: none;
 }
+
 img {
     width: 100%;
     height: 250px;
@@ -44,4 +47,51 @@ body {
 .filters button {
     background-color: #2E7D32;
     color: white;
+}
+
+.search {
+    width: 940px;
+    margin: 20px auto;   /* to center */
+}
+
+.search input {
+    width: 730px;
+    padding: 14px;
+    font-size: 18px;
+    box-sizing: border-box;
+}
+
+.search button {
+    padding: 14px 24px;
+    font-size: 18px;
+    background-color: #2E7D32;
+    color: white;
+}
+
+.product {
+    display: grid;
+    grid-template-columns: 500px 500px;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+.product img {
+    display: block;
+    width: 450px;
+    height: 450px;
+    margin: 0 auto;
+}
+
+.details {
+    max-width: 440px;
+    padding: 30px;
+    background-color: #FBF5E1;
+    border-radius: 16px;
+}
+
+.details button {
+    background-color: #2E7D32;
+    color: white;
+    padding: 8px 16px;
 }
