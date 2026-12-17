@@ -169,6 +169,6 @@ class AdminInventoryTest {
     void guestCannotAccessAdminAPI() throws Exception {
 
         mockMvc.perform(get("/api/admin/products"))
-                .andExpect(status().isForbidden());
+                .andExpect(status().isUnauthorized());
     }
 }

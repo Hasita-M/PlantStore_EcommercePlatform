@@ -20,6 +20,8 @@ import org.springframework.web.bind.annotation.RequestParam;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.HashMap;
+import com.plantstore.model.OrderStatus;
+import com.plantstore.model.PaymentStatus;
 
 @Controller
 public class CheckoutController {
@@ -97,6 +99,9 @@ public class CheckoutController {
         order.setShippingPostalCode(postalCode);
         order.setShippingCountry("Canada");
         order.setBillingAddress(street + ", " + city + ", " + province + " " + postalCode);
+        order.setOrderStatus(OrderStatus.CONFIRMED);
+        order.setPaymentStatus(PaymentStatus.APPROVED);
+
         orderDao.storeOrder(order);
 
         ArrayList<OrderItem> items = new ArrayList<>();

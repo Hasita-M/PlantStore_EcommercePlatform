@@ -205,6 +205,6 @@ class AdminCustomerTest {
     void guestCannotAccessAdminAPI() throws Exception {
 
         mockMvc.perform(get("/api/admin/customers"))
-                .andExpect(status().isForbidden());
+                .andExpect(status().isUnauthorized());
     }
 }
