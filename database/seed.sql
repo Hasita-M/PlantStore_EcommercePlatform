@@ -125,3 +125,22 @@ VALUES
     (5, 'CARE-004', 'Pruning Shears', 'Garden Bloom',
      'Gardening shears for trimming plants and small branches.',
      24.99, 25, '/images/products/pruning-shears.jpg');
+
+
+-- Demo administrator account
+INSERT INTO customers (
+    first_name,
+    last_name,
+    email,
+    password_hash,
+    phone,
+    role
+)
+VALUES (
+           'Admin',
+           'User',
+           'admin@plantstore.com',
+           '{bcrypt}$2a$10$MGOI7wYyQMxzEzKbyv3TxOUtbfZ.kfwMX7IA29DBRPGEXmV1ZQGua',
+           NULL,
+           'ADMIN'
+       );
