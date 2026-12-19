@@ -14,7 +14,7 @@ Instructions using Docker
   - Backend Health http://localhost:8080/api/health
 - Ctrl C to Stop and run: docker compose down
 
-Instructions using local host
+Instructions using local host (without docker)
 - Install Java 17, MySQL version 9 and Node.js
 - Start MYSQL server
 - Git clone the HTTPS clone link from github: git clone https://github.com/Hasita-M/PlantStore_EcommercePlatform.git
